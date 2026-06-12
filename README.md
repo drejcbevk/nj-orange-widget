@@ -1,11 +1,11 @@
-# Neighbor Joining (Orange widget)
+# Neighbor Joining Orange widget
 
-Repozitorij vsebuje implementacijo Neighbor Joining (NJ) algoritma in interaktivni widget za vizualizacijo dendrogramov, zasnovan za okolje Orange.
+Repozitorij vsebuje implementacijo algoritma združevanja sosedov (Neighbor Joining) in interaktivni widget za vizualizacijo dendrogramov, zasnovan za okolje Orange.
 
 
 ### Funkcionalnosti
 
-Widget ponuja interaktivno vizualizacijo in analizo NJ dreves, zgrajenih iz matrik razdalj. Omogoča:
+Widget ponuja interaktivno vizualizacijo in analizo dreves zgrajenih z algoritmom združevanja sosedov. Omogoča:
 
 - **Obrezovanje drevesa (pruning)**, ki omeji globine prikazanega dendrograma.
 - **Ročno izbiro gruč (manual selection)**, kjer lahko uporabnik neposredno označi posamezne gruče z miško.
@@ -47,13 +47,13 @@ Prikaz delovanja na treh podatkovnih množicah dostopnih v Orange-u (Housing, Ir
 
 ### Uporabniški vmesnik
 
-![Iris Demo](images/image_1.png)
-*Osnovni prikaz Neighbor Joining dendrograma na podatkovni množici Iris.*
+![Iris Demo](images/cars_tree.png)
+*Osnovni prikaz Neighbor Joining dendrograma na podatkovni množici Cars.*
 
-![Iris Demo – Manual Selection](images/image_2.png)
+![Iris Demo – Manual Selection](images/cars_manual_selection.png)
 *Ročna izbira gruč v dendrogramu.*
 
-![Iris Demo – Top N](images/image_3.png)
+![Iris Demo – Top N](images/cars_top_n.png)
 *Samodejna razdelitev dendrograma na izbrano število gruč (Top N).*
 
 
